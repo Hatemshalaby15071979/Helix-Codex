@@ -7,12 +7,12 @@
 
 <!-- badges:start -->
 
-[![CI](https://github.com/Hatemshalaby15071979/Helix-Codex/actions/workflows/pip%20in%20/release%20for%20filelock,%20filelock,%20filelock,%20filelock,%20filelock,%20filelock,%20filelock,%20filelock,%20filelock,%20filelock,%20filelock,%20filelock,%20filelock,%20filelock,%20filelock,%20filelock,%20filelock,%20filelock,%20filelock,%20filelock,%20filelock,%20filelock,%20filelock%20-%20Update%20#1766508189/badge.svg)](https://github.com/Hatemshalaby15071979/Helix-Codex/actions)
+[![CI](https://github.com/Hatemshalaby15071979/Helix-Codex/actions/workflows/.github/workflows/readiness.yml/badge.svg)](https://github.com/Hatemshalaby15071979/Helix-Codex/actions)
 ![licence](https://img.shields.io/badge/licence-MIT-blue)
 [![last commit](https://img.shields.io/github/last-commit/Hatemshalaby15071979/Helix-Codex)](https://github.com/Hatemshalaby15071979/Helix-Codex/commits/release/simulated-production-2026-11)
-![status](https://img.shields.io/badge/ci-success-brightgreen?label=success%20(2026-12-07))
+![status](https://img.shields.io/badge/ci-success-brightgreen?label=success%20(2026-12-09))
 
-*Measured 2026-12-10 — CI **success**; head `779010b` (2026-12-07); Python.*
+*Measured 2026-12-10 — CI **success**; head `ff7dab6` (2026-12-09); Python.*
 
 <!-- No static test or coverage count is shown here: a frozen
      number decays silently. Run the suite for a current figure;
