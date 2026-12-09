@@ -5,20 +5,6 @@
 # Helix Prime (Helix Codex)
 
 
-<!-- badges:start -->
-
-[![CI](https://github.com/Hatemshalaby15071979/Helix-Codex/actions/workflows/.github/workflows/readiness.yml/badge.svg)](https://github.com/Hatemshalaby15071979/Helix-Codex/actions)
-![licence](https://img.shields.io/badge/licence-MIT-blue)
-[![last commit](https://img.shields.io/github/last-commit/Hatemshalaby15071979/Helix-Codex)](https://github.com/Hatemshalaby15071979/Helix-Codex/commits/release/simulated-production-2026-11)
-![status](https://img.shields.io/badge/ci-success-brightgreen?label=success%20(2026-12-09))
-
-*Measured 2026-12-10 — CI **success**; head `ff7dab6` (2026-12-09); Python.*
-
-<!-- No static test or coverage count is shown here: a frozen
-     number decays silently. Run the suite for a current figure;
-     the CI badge above is the live status. -->
-<!-- badges:end -->
-
 [![CI](https://github.com/Hatemshalaby15071979/Helix-Codex/actions/workflows/ci.yml/badge.svg)](https://github.com/Hatemshalaby15071979/Helix-Codex/actions)
 ![licence](https://img.shields.io/badge/licence-MIT-blue)
 ![status](https://img.shields.io/badge/status-v0.9.0%20released-blue)
@@ -35,6 +21,21 @@
 The governed, local-first operations core for contact-centre and back-office work —
 identity, role-based access, forecasting, CRM, a workflow engine, and a fail-closed
 gate, all on your own machine.
+
+
+<!-- badges:start -->
+
+[![CI](https://github.com/Hatemshalaby15071979/Helix-Codex/actions/workflows/readiness.yml/badge.svg)](https://github.com/Hatemshalaby15071979/Helix-Codex/actions)
+![licence](https://img.shields.io/badge/licence-MIT-blue)
+[![last commit](https://img.shields.io/github/last-commit/Hatemshalaby15071979/Helix-Codex)](https://github.com/Hatemshalaby15071979/Helix-Codex/commits/release/simulated-production-2026-11)
+![status](https://img.shields.io/badge/ci-success-brightgreen?label=success%20(2026-12-09))
+
+*Measured 2026-12-10 — CI **success**; head `ff7dab6` (2026-12-09); Python.*
+
+<!-- No static test or coverage count is shown here: a frozen
+     number decays silently. Run the suite for a current figure;
+     the CI badge above is the live status. -->
+<!-- badges:end -->
 
 ## What this is and why it's here
 
